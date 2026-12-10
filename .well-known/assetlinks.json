@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "kr.co.skycastle.safestock",
+        "sha256_cert_fingerprints": ["CA:DD:DA:01:50:4D:11:E8:A7:1E:84:52:F6:23:72:3A:DD:5D:BF:03:31:81:2F:F7:ED:0A:A4:51:9A:8A:44:18"]
+      }
+    }]
